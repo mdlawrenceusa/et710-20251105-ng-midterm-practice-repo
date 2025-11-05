@@ -1,0 +1,1 @@
+# et710-20251105-ng-midterm-practice-repo
